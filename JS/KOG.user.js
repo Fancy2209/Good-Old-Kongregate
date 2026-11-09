@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Good Old Kongregate
 // @namespace    https://greasyfork.org/users/1206953
-// @version      1.5.01
+// @version      1.5.02
 // @description  Gone but not forgotten - browse Kongregate with the pre-2023 style
 // @author       Fancy2209, Matrix4348
 // @match        *://www.kongregate.com/*
@@ -251,8 +251,11 @@ function fix_kongpanion_image(node){
 
 function kongpanion_css(A){
     if( document.readyState == "complete" ){
-        var node = document.getElementsByClassName("cur_kpan")[0].getElementsByTagName("IMG")[0];
-        fix_kongpanion_image(node);
+        var parent = document.getElementsByClassName("cur_kpan")[0];
+        if(parent){
+            var node = parent.getElementsByTagName("IMG")[0];
+            fix_kongpanion_image(node);
+        }
     }
     else{
         setTimeout( function(B){ kongpanion_css(B); }, 1000, A-1);
