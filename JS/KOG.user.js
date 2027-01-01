@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Good Old Kongregate
 // @namespace    https://greasyfork.org/users/1206953
-// @version      1.5.02
+// @version      1.5.03
 // @description  Gone but not forgotten - browse Kongregate with the pre-2023 style
 // @author       Fancy2209, Matrix4348
 // @match        *://www.kongregate.com/*
@@ -923,7 +923,7 @@ $j( document ).ready(function() {
 </a>
 <ul class="footer_sub clearfix">
 <li class="kongregate_copyright">
-  <span>© 2026 </span>
+  <span>© 2027 </span>
   <a class="spriteall spritesite" href="https://www.kongregate.com/">Kongregate</a>
   <span>&nbsp;&nbsp;All rights reserved.</span>
 </li>
@@ -3046,7 +3046,7 @@ kong_ads.displayAd("kong_home_bf_281x90_3");
                     }
                     else if(v6==0 && node.id=="global"){ // Changes from December 14th, 2023 moved game page banners below games
                         v6=1;
-                        let reference_node = document.getElementById("progress_bar_target") || node.parentNode.firstElementChild; // #progress_bar_target seems to have disappeared in Auguest 2026.
+                        let reference_node = document.getElementById("progress_bar_target") || node.parentNode.firstElementChild; // #progress_bar_target seems to have disappeared in August 2026.
                         let pN = reference_node.parentNode;
                         pN.insertBefore(node,reference_node);
                         let n=document.createElement("div");
